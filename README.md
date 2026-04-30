@@ -1,3 +1,6 @@
+Open https://api-rick-and-morty-react-estudo-lg9zk2r1x.vercel.app/ for view
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
